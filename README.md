@@ -51,4 +51,9 @@ Alternatively, run `main.py` using Python.
 
 
 ## Project Outcome
-This project demonstrates the use of Python fundamentals to automate student mark calculations and analyse the academic performance of multiple students.
+Through this project, I gained practical experience in Python programming and learned how to:
+1. Accept and process user inputs.
+2. Store and manage student details.
+3. Apply Python programming concepts.
+4. Execute a Python program and verify its output.
+This project helped strengthen my understanding of basic Python programming and its practical applications.
