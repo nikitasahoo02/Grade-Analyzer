@@ -49,9 +49,6 @@ The Student Grade Analyzer is a Python-based application that collects and analy
 
 Alternatively, run `main.py` using Python.
 
-## Project Output
-
-
 
 ## Project Outcome
 This project demonstrates the use of Python fundamentals to automate student mark calculations and analyse the academic performance of multiple students.
