@@ -19,7 +19,7 @@ The Student Grade Analyzer is a Python-based project developed to calculate and 
 - Jupyter Notebook
 
 ## Project Files
-- `Grade Analyzer.ipynb` – Main project implementation.
+- `Grade Analyzer for Students.ipynb` – Main project implementation.
 - `Project Output/` – Contains screenshots of the project outputs.
 
 ## How to Run
