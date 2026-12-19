@@ -1,59 +1,36 @@
-# Student Grade Analyzer Using Python
+# Student Grade Analyzer
 
-## Project Description
-The Student Grade Analyzer is a Python-based application that collects and analyses marks for multiple students. It calculates their academic performance and generates individual student reports.
+## Project Overview
+The Student Grade Analyzer is a Python-based project developed to calculate and analyse students' academic performance. It processes students' marks and generates performance summaries, including grades and pass/fail status.
 
 ## Features
-- Accepts details of multiple students.
-- Collects student names and roll numbers.
-- Accepts marks in five subjects.
-- Calculates total marks and average.
-- Identifies highest and lowest subject marks.
-- Assigns grades based on average marks.
-- Determines PASS or FAIL status.
-- Validates user input.
-- Generates individual reports for each student.
+- Enter student names and roll numbers.
+- Record marks for five subjects.
+- Calculate total and average marks.
+- Identify the highest and lowest scoring subjects.
+- Assign grades based on average marks.
+- Determine pass/fail status.
+- Generate individual student performance reports.
+- Display student performance using a gauge chart.
 
 ## Technologies Used
 - Python
-- Google Colab
-- GitHub
+- Matplotlib
+- Jupyter Notebook
 
-## Python Concepts Used
-- Variables and data types
-- Lists and dictionaries
-- Loops
-- Conditional statements
-- Functions
-- Exception handling
-- Input validation
-
-## Grading Criteria
-| Average Marks | Grade |
-|---|---|
-| 90–100 | A |
-| 80–89 | B |
-| 70–79 | C |
-| 60–69 | D |
-| 50–59 | E |
-| Below 50 | F |
-
-**Passing criteria:** A student must score at least 40 marks in every subject to pass.
+## Project Files
+- `Grade Analyzer.ipynb` – Main project implementation.
+- `Project Output/` – Contains screenshots of the project outputs.
 
 ## How to Run
-1. Download the `Student_Grade_Analyzer.ipynb` file.
-2. Open Google Colab.
-3. Upload the notebook.
-4. Run the cells.
-5. Enter the number of students and their details when prompted.
+1. Download or clone this repository.
+2. Open the Jupyter Notebook.
+3. Run the notebook cells in sequence.
+4. Enter the student details and marks when prompted.
+5. View the calculated results and performance visualization.
 
-Alternatively, run `main.py` using Python.
+## Project Output
+Screenshots of the program execution and visualization are available in the `Project Output` folder.
 
-
-## Project Outcome
-Through this project, I gained practical experience in Python programming and learned how to:
-1. Accept and process user inputs.
-2. Store and manage student details.
-3. Apply Python programming concepts.
-4. Execute a Python program and verify its output.
-This project helped strengthen my understanding of basic Python programming and its practical applications.
+## Conclusion
+This project demonstrates the use of Python for student performance analysis and data visualization. It provides a simple way to calculate grades and understand academic performance.
